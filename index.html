@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GENKAI CLAN | Creator Preset Alight Motion</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.6);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff9800;
+}
+
+section{
+min-height:100vh;
+padding:120px 8%;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.hero{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:50px;
+align-items:center;
+}
+
+.hero img{
+width:320px;
+height:320px;
+object-fit:cover;
+border-radius:50%;
+border:5px solid #ff9800;
+box-shadow:0 0 40px rgba(255,153,0,.4);
+margin:auto;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero h2{
+font-size:25px;
+color:#ff9800;
+margin-bottom:20px;
+}
+
+.hero p{
+line-height:1.8;
+opacity:.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 35px;
+background:#ff9800;
+color:white;
+text-decoration:none;
+border-radius:50px;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 0 25px #ff9800;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.container{
+max-width:1200px;
+width:100%;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#111;
+padding:30px;
+border-radius:15px;
+transition:.4s;
+border:1px solid #222;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#ff9800;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#ff9800;
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+justify-content:center;
+}
+
+.skill{
+padding:14px 22px;
+background:#111;
+border-radius:40px;
+border:1px solid #333;
+transition:.3s;
+}
+
+.skill:hover{
+background:#ff9800;
+}
+
+.testimonial{
+text-align:center;
+max-width:700px;
+margin:auto;
+font-size:18px;
+line-height:1.8;
+opacity:.8;
+}
+
+footer{
+padding:40px;
+text-align:center;
+background:#090909;
+}
+
+.fade{
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:768px){
+
+.hero{
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero img{
+width:230px;
+height:230px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">GENKAI CLAN</div>
+
+<nav>
+<a href="#about">Tentang</a>
+<a href="#portfolio">Portofolio</a>
+<a href="#skill">Skill</a>
+<a href="#testimoni">Testimoni</a>
+</nav>
+
+</header>
+
+<section>
+
+<div class="hero fade">
+
+<div>
+
+<h1>GENKAI CLAN</h1>
+
+<h2>KANG PRESET</h2>
+
+<p>
+Creator Preset Alight Motion yang fokus membuat preset berkualitas,
+desain visual modern, serta membagikan tutorial editing yang mudah dipahami.
+</p>
+
+<a href="#portfolio" class="btn">Lihat Portofolio</a>
+
+</div>
+
+<div>
+
+<img src="pp_genkai_jirr.png" alt="GENKAI">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="container fade">
+
+<h2 class="title">Tentang Saya</h2>
+
+<div class="card">
+
+<h3>Creator Preset</h3>
+
+<p>
+
+Saya adalah kreator preset Alight Motion yang membuat preset
+berkualitas tinggi untuk membantu editor menghasilkan video yang
+lebih menarik dengan proses yang cepat dan profesional.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="portfolio">
+
+<div class="container fade">
+
+<h2 class="title">Portofolio</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>TikTok Official</h3>
+
+<p>
+
+Kumpulan preset, tutorial editing, dan konten kreatif.
+
+</p>
+
+<br>
+
+<a class="btn" target="_blank"
+href="https://www.tiktok.com/@genkaiofficial?_r=1&_t=ZS-98W7rkpXNdH">
+
+Kunjungi TikTok
+
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>Preset Alight Motion</h3>
+
+<p>
+
+Preset premium dengan efek cinematic, velocity,
+shake, glow, dan berbagai style viral.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Tutorial Editing</h3>
+
+<p>
+
+Konten edukasi editing yang mudah dipahami untuk
+pemula hingga editor profesional.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skill">
+
+<div class="container fade">
+
+<h2 class="title">Skill</h2>
+
+<div class="skills">
+
+<div class="skill">Alight Motion</div>
+
+<div class="skill">Preset Editing</div>
+
+<div class="skill">Motion Graphics</div>
+
+<div class="skill">Velocity Edit</div>
+
+<div class="skill">Color Grading</div>
+
+<div class="skill">Video Effects</div>
+
+<div class="skill">Content Creator</div>
+
+<div class="skill">TikTok Creator</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="testimoni">
+
+<div class="container fade">
+
+<h2 class="title">Testimoni</h2>
+
+<div class="testimonial">
+
+"Preset dari GENKAI CLAN sangat mudah digunakan,
+hasilnya smooth, cinematic, dan cocok untuk berbagai
+jenis konten TikTok maupun Instagram."
+
+<br><br>
+
+★★★★★
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 GENKAI CLAN • Creator Preset Alight Motion
+
+</footer>
+
+<script>
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
+});
+
+document.querySelectorAll(".fade").forEach(el=>observer.observe(el));
+
+</script>
+
+</body>
+</html>
